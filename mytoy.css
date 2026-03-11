@@ -1,0 +1,25 @@
+* {background-color: beige;}
+
+a:hover {
+    color: rgb(5, 5, 5);
+}
+
+div {margin: 20px 20px;}
+
+form {margin: 10px;}
+
+img{
+    height: 30%;
+    width: 100%;
+    ;
+}
+
+h1 {
+text-align: center;
+text-decoration: underline;
+color: brown;}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+}
